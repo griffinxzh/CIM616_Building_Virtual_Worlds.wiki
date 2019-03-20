@@ -15,7 +15,7 @@ ______
 
 ### _➢ Field Research_
 New Orleans Historic VOODOO Museum
-![scene](https://github.com/griffinxzh/CIM616_Building_Virtual_Worlds/blob/master/Midterm/voodoo%20museum/scene.jpg?raw=true)
+![scene](https://github.com/griffinxzh/CIM616_Building_Virtual_Worlds/blob/master/Midterm/voodoo%20museum/scene%20all.jpg?raw=true)
 ______
 ### _➢ Motivation_
 I am a museum lover myself and I often spend hours in one museum for those intriguing stories. According to my experience,  most historical museums tend to use pictures, text-heavy art-boards and videos to tell stories, which is somehow boring. I want to create the interactive storytelling experience (in VR) for audience and get them immersed in the history. The project will be an add-up exhibition in the museum.
