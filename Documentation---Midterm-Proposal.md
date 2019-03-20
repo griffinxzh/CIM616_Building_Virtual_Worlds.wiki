@@ -1,5 +1,5 @@
 
-## 🎎 Make your Voodoo Doll
+## 🎎 Make Your Voodoo Doll
 ![cover](https://github.com/griffinxzh/CIM616_Building_Virtual_Worlds/blob/master/Midterm/voodoo%20museum/cover.jpg?raw=true)
 ### _➢ Background Info_
 
