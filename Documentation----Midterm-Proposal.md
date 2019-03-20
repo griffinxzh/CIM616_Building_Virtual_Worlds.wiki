@@ -1,7 +1,7 @@
 
-## Build up your Voodoo Doll
+## 🎎 Build up your Voodoo Doll
 
-### _Background Info_
+### _➢ Background Info_
 
 Louisiana VOODOO, also known as New Orleans Voodoo, describes a set of spiritual folkways developed from the traditions of the African diaspora. It is a cultural form of the Afro-American religions developed by West and Central Africans populations of the U.S. state of Louisiana, though its practitioners are not exclusively of African-American descent. Its liturgical language is Louisiana Creole French, the language of the Louisiana Creole people.
 
@@ -13,8 +13,17 @@ The dolls are used to affect other people and/or situations. Each doll is made f
 
 ______
 
-### _Field Research_
+### _➢ Field Research_
 New Orleans Historic VOODOO Museum
+(pix display)
 ______
-### _Motivation_
-I am a museum lover myself and I often spend hours in one museum just for those intriguing stories. According to my experience,  most historical museums tend to use pictures, text-heavy art-boards and videos to tell stories, which is somehow boring. I want to create the interactive storytelling experience for audience and get them immersed in the history.
+### _➢ Motivation_
+I am a museum lover myself and I often spend hours in one museum for those intriguing stories. According to my experience,  most historical museums tend to use pictures, text-heavy art-boards and videos to tell stories, which is somehow boring. I want to create the interactive storytelling experience (in VR) for audience and get them immersed in the history. The project will be an add-up exhibition in the museum.
+________
+
+### _➢ Proposal_
+Create an experience allowing participants to build up their voodoo doll in VR headset.
+
+- Create a room with voodoo decorations
+- Inside the room, there's one interactive section 
+- The voodoo doll parts are scattered around, participants should gather them to create the voodoo doll
